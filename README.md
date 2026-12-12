@@ -140,6 +140,10 @@ Encam: `release\Kew-Setup-1.0.0.exe` (sazkirina bê-rêvebir, kurteriyên Destp�
 
 ---
 
+## 💬 Civak
+
+Ji bo pirs, raman û beşdariyê were **[Cybergah Lab](https://t.me/cybergahlab)** li Telegramê: civakeke li ser OSINT, ewlehiya sîber, nepenîtî û AI ya herêmî. Beşeke Kurdî jî heye.
+
 ## 📜 Lîsans
 
 **GPL-3.0-or-later** — Nermalava azad. Bi kar bîne, vekole, parve bike, baştir bike.

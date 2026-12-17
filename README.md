@@ -16,6 +16,7 @@
   <img src="https://img.shields.io/badge/React-18-61dafb">
   <img src="https://img.shields.io/badge/yt--dlp-bundled-ff0033">
   <a href="https://github.com/cybergah/KEW-Windows/actions/workflows/build.yml"><img src="https://github.com/cybergah/KEW-Windows/actions/workflows/build.yml/badge.svg" alt="Build"></a>
+  <a href="https://t.me/cybergahlab"><img src="https://img.shields.io/badge/Telegram-Cybergah%20Lab-26A5E4?logo=telegram&logoColor=white" alt="Telegram: Cybergah Lab"></a>
 </p>
 
 <p align="center">

@@ -748,7 +748,7 @@ function PlayerScreen({
   item: DownloadRecord | null;
   onOpen: (d: DownloadRecord) => void;
 }) {
-  const src = item?.playUri || item?.localUri;
+  const src = toPlayableSrc(item?.playUri || item?.localUri || "");
   if (!item || !src) {
     return (
       <div className="empty">

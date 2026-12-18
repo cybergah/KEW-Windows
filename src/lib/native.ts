@@ -58,13 +58,34 @@ export async function openFile(uri: string, _mime?: string) {
   await kew.openPath(uri);
 }
 
-export function browserDownload(url: string, _filename: string) {
-  window.open(url, "_blank");
+/** The URL itself if it is a plain http(s) link, otherwise null. */
+function safeHttpUrl(raw: string): string | null {
+  try {
+    const u = new URL(raw.trim());
+    return u.protocol === "http:" || u.protocol === "https:" ? u.href : null;
+  } catch {
+    return null;
+  }
 }
 
-// Convert a filesystem path / file-uri into a <video>-playable src.
+export function browserDownload(url: string, _filename: string) {
+  const safe = safeHttpUrl(url);
+  if (safe) window.open(safe, "_blank", "noopener");
+}
+
+// Convert a filesystem path / file-uri into a <video>-playable src. Media is
+// served by the main process on kew-media:// (see electron/main.cjs), which
+// only exposes files inside the Kew downloads folder. Older history entries
+// stored file:/// URLs; they are converted here too.
 export function toPlayableSrc(pathOrUri: string): string {
-  if (!pathOrUri) return pathOrUri;
-  if (pathOrUri.startsWith("file:")) return pathOrUri;
-  return "file:///" + pathOrUri.replace(/\\/g, "/");
+  if (!pathOrUri || pathOrUri.startsWith("kew-media:")) return pathOrUri;
+  let fp = pathOrUri;
+  if (fp.startsWith("file:")) {
+    try {
+      fp = decodeURIComponent(new URL(fp).pathname).replace(/^\/([A-Za-z]:)/, "$1");
+    } catch {
+      return "";
+    }
+  }
+  return "kew-media://media/" + encodeURIComponent(fp.replace(/\//g, "\\"));
 }

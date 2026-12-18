@@ -119,13 +119,13 @@ npm start          # vite build + electron .
 # Install NSIS (makensis.exe), then:
 makensis installer.nsi
 ```
-Output: `release\Kew-Setup-1.0.0.exe` (installs without admin rights, with Start menu + Desktop shortcuts).
+Output: `release\Kew-Setup-1.1.0.exe` (installs without admin rights, with Start menu + Desktop shortcuts).
 
 ---
 
 ## 📥 Install (users)
 
-- Download `Kew-Setup-1.0.0.exe` from [Releases](https://github.com/cybergah8-lang/KEW-Windows/releases/latest), run it, choose a location and install.
+- Download `Kew-Setup-1.1.0.exe` from [Releases](https://github.com/cybergah/KEW-Windows/releases/latest), run it, choose a location and install.
 - Or run the **portable** version (`release\Kew-win\Kew.exe`) without installing.
 - Downloaded files: `C:\Users\<your name>\Downloads\Kew`
 
@@ -148,6 +148,6 @@ Output: `release\Kew-Setup-1.0.0.exe` (installs without admin rights, with Start
 <p align="center">
   <img src="images/logo.png" width="64"><br>
   <b>Cybergah Group</b> · <a href="https://cybergah.com">cybergah.com</a><br>
-  <sub>Kew v1.0.0 · © 2026 · Open source · GPL-3.0</sub><br>
+  <sub>Kew v1.1.0 · © 2026 · Open source · GPL-3.0</sub><br>
   <sub><i>Free as a bird. 🕊️</i></sub>
 </p>

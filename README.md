@@ -121,13 +121,13 @@ npm start          # vite build + electron .
 # NSIS daxe (makensis.exe), paşê:
 makensis installer.nsi
 ```
-Encam: `release\Kew-Setup-1.0.0.exe` (sazkirina bê-rêvebir, kurteriyên Destpêk + Sermase).
+Encam: `release\Kew-Setup-1.1.0.exe` (sazkirina bê-rêvebir, kurteriyên Destpêk + Sermase).
 
 ---
 
 ## 📥 Sazkirin (bikarhêner)
 
-- `Kew-Setup-1.0.0.exe` veke → cih hilbijêre → saz bike.
+- `Kew-Setup-1.1.0.exe` veke → cih hilbijêre → saz bike.
 - An jî guhertoya **portable** (`release\Kew-win\Kew.exe`) bê sazkirin bimeşîne.
 - Dosyên daxistî: `C:\Users\<navê te>\Downloads\Kew`
 
@@ -154,6 +154,6 @@ Ji bo pirs, raman û beşdariyê were **[Cybergah Lab](https://t.me/cybergahlab)
 <p align="center">
   <img src="images/logo.png" width="64"><br>
   <b>Cybergah Group</b> · <a href="https://cybergah.com">cybergah.com</a> · info@cybergah.com<br>
-  <sub>Kew v1.0.0 · © 2026 · Çavkanî vekirî / Open source · GPL-3.0</sub><br>
+  <sub>Kew v1.1.0 · © 2026 · Çavkanî vekirî / Open source · GPL-3.0</sub><br>
   <sub><i>Azad wek çûk. 🕊️</i></sub>
 </p>
